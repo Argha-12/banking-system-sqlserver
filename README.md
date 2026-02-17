@@ -3,7 +3,7 @@
 
 A production-style **pure SQL project** built on **Microsoft SQL Server** that simulates real-world banking operations. No frontend — all business logic, reporting, and data processing is handled entirely through SQL.
 
-> **Level:** 2+ Years Experience | **Database:** SQL Server | **Tool:** SSMS
+**Database:** SQL Server | **Tool:** SSMS
 
 ---
 
